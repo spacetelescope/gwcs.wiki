@@ -15,7 +15,7 @@ Clone the repository on **spacetelescope**.
 ```
 git status # should show you are on master.
 git branch 2.0.0x
-git checkout 2.0.x
+git checkout 2.0.0x
 ```
 
 2. Make last changes to the release branch. Edit _CHANGES.rst_ to set the release date. Edit _setup.py_ to set the version to "2.0.0". If necessary make other code changes (there should be only minor changes at this point, if any).
